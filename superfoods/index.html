@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-store, must-revalidate">
+  <meta http-equiv="Expires" content="0">
+  <meta http-equiv="Pragma" content="no-cache">
+  <link rel="icon" type="image/x-icon" href="./icons/favicon.ico">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>Superfoods</title>
+</head>
+<body>
+  <header>
+    <svg fill="none" height="22" viewBox="0 0 20 16" width="26" xmlns="http://www.w3.org/2000/svg"><g fill="#000"><path d="m0 0h20v2h-20z"></path><path d="m0 7h20v2h-20z"></path><path d="m0 14h20v2h-20z"></path></g></svg>
+    <img src="./imgs/logo-paleobull.png" alt="logo">
+    <a class="carrito">
+        <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-left:-2px"><path class="circle" d="M9.5 20C9.77614 20 10 19.7761 10 19.5C10 19.2239 9.77614 19 9.5 19C9.22386 19 9 19.2239 9 19.5C9 19.7761 9.22386 20 9.5 20Z" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path class="circle" d="M18.5 20C18.7761 20 19 19.7761 19 19.5C19 19.2239 18.7761 19 18.5 19C18.2239 19 18 19.2239 18 19.5C18 19.7761 18.2239 20 18.5 20Z" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><path d="M3 3H6.27273L8.46545 13.7117C8.54027 14.08 8.7452 14.4109 9.04436 14.6464C9.34351 14.8818 9.71784 15.0069 10.1018 14.9997H18.0545C18.4385 15.0069 18.8129 14.8818 19.112 14.6464C19.4112 14.4109 19.6161 14.08 19.6909 13.7117L21 6.9999H7.09091" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="fill:none !important"></path></svg>
+        <span class="cantidad">0</span>
+    </a>
+  </header>
+  <nav>
+    <ul>
+      <li>
+        <a href="#" class="menu-label">
+            <span>Snacks</span>
+            <span class="icon">
+              <svg width="13" height="8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.414.086 7.9 6.57 6.485 7.985 0 1.5 1.414.086Z" fill="#000"></path><path d="M12.985 1.515 6.5 8 5.085 6.586 11.571.101l1.414 1.414Z" fill="#000"></path></svg>
+            </span>
+        </a>
+      </li>
+      <li>
+        <a href="#" class="menu-label">
+            <span>Suplementos</span>
+            <span class="icon">
+              <svg width="13" height="8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.414.086 7.9 6.57 6.485 7.985 0 1.5 1.414.086Z" fill="#000"></path><path d="M12.985 1.515 6.5 8 5.085 6.586 11.571.101l1.414 1.414Z" fill="#000"></path></svg>
+            </span>
+        </a>
+      </li>
+      <li>
+        <a href="#" class="menu-label">
+            <span>Superfoods</span>
+            <span class="icon">
+              <svg width="13" height="8" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M1.414.086 7.9 6.57 6.485 7.985 0 1.5 1.414.086Z" fill="#000"></path><path d="M12.985 1.515 6.5 8 5.085 6.586 11.571.101l1.414 1.414Z" fill="#000"></path></svg>
+            </span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  <main>
+    <h1>Superfoods</h1>
+    <div class="item-container">
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Arandano.png" alt="Arandano">
+        </div>
+        <div class="desc">          
+          <span class="pvp">
+            19,95 €
+          </span>
+          <span class="nombre">
+            Arandano Rojo en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Matcha.png" alt="Matcha">
+        </div>
+        <div class="desc">          
+          <span class="pvp">
+            9,90 €
+          </span>
+          <span class="nombre">
+            Té Matcha Premium
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Acaicopia.png" alt="Acai">
+        </div><div class="desc">
+          
+          <span class="pvp">
+            17,45 €
+          </span>
+          <span class="nombre">
+            Acai en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Cacao.png" alt="Cacao">
+        </div>
+        <div class="desc">    
+          <span class="pvp">
+            17,45 €
+          </span>
+          <span class="nombre">
+            Cacao en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Espirulinacopia.png" alt="Espirulina">
+        </div>
+        <div class="desc">
+          <span class="pvp">
+            9,95 €
+          </span>
+          <span class="nombre">
+            Espirulina en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Inulinacopia.png" alt="Inulina">
+        </div>
+        <div class="desc">
+          <span class="pvp">
+            9,45 €
+          </span>
+          <span class="nombre">
+            Inulina en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Kalecopia.png" alt="Kale">
+        </div>
+        <div class="desc">        
+          <span class="pvp">
+            21,95 €
+          </span>
+          <span class="nombre">
+            Kale en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Reishicopia.png" alt="Reishi">
+        </div>
+        <div class="desc">          
+          <span class="pvp">
+            17,95 €
+          </span>
+          <span class="nombre">
+            Reishi en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Gojicopia.png" alt="Goji">
+        </div>
+        <div class="desc">        
+          <span class="pvp">
+            15,45 €
+          </span>
+          <span class="nombre">
+            Bayas de Goji Deshidratadas
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Baobab.png" alt="Baobab">
+        </div>
+        <div class="desc">          
+          <span class="pvp">
+            13,95 €
+          </span>
+          <span class="nombre">
+            Baobab en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="foto">
+          <img src="./imgs/Psyllium.png" alt="Psyllium">
+        </div>
+        <div class="desc">          
+          <span class="pvp">
+            10,45 €
+          </span>
+          <span class="nombre">
+            Psyllium en Polvo
+          </span>
+          <form method="post" action="cart/add">
+              <input type="hidden" name="id" value="47749239636307">
+              <button class="btn" type="submit" name="add">
+              <span>Añadir</span>
+            </button>
+          </form>
+        </div>
+        <div class="new">
+          NEW
+        </div>
+      </div>
+
+    </div>
+  </main>
+  <footer>
+    <ul>        
+      <li>
+        <img src="./imgs/visa.svg" alt="credit card icon">
+      </li>      
+      <li>
+        <img src="./imgs/master.svg" alt="credit card icon">
+      </li>      
+      <li>
+        <img src="./imgs/maestro.svg" alt="credit card icon">
+      </li>      
+      <li>
+        <img src="./imgs/google_pay.svg" alt="credit card icon">
+      </li>      
+      <li>
+        <img src="./imgs/apple_pay.svg" alt="credit card icon">
+      </li>  
+  </ul>
+</footer>
+
+</body>
+</html>

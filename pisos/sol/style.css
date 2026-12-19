@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aliceblue;
+}
+
+h1 {
+    text-align: center;
+}
+
+form.filtro {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 40px;
+}
+input[type="submit"], select {
+    width: 320px;
+    height: 40px;
+    padding: 10px 20px;
+    margin: 10px 0;
+    font-size: 16px;
+    text-align: center;
+    text-align-last:center;
+    border: 1px solid black;
+    border-radius: 4px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+h2 {
+    text-align: center;
+}
+.pisos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.piso {
+    width: 320px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    border-radius: 4px;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.nombre {
+    font-size: 20px;
+    font-weight: bold;
+}
+.desc, .dir {
+    font-size: 16px;
+}
+img {
+    height: 20px;
+}
